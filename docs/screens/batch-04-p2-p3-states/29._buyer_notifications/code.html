@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-10" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="px-page-margin pt-4 pb-3 border-b border-light-outline-variant flex flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <a href="../buyer-saved-homes/BuyerSavedHomes.html" class="min-h-[48px] min-w-[48px] inline-flex items-center justify-center rounded-full text-light-on-surface" aria-label="Back to Saved">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+          </a>
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Notifications</h1>
+        </div>
+        <button type="button" class="min-h-[44px] font-body text-label-md text-light-on-surface underline underline-offset-4">Mark all read</button>
+      </div>
+      <div class="flex items-center justify-between gap-2">
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Showing newly published matches for your saved searches.</p>
+        <div class="inline-flex shrink-0 rounded-full bg-light-surface-container border border-light-outline-variant p-0.5">
+          <button type="button" data-nf="feed" class="nf-tab min-h-[28px] rounded-full bg-light-primary text-light-on-primary px-2 font-body text-label-sm">Feed</button>
+          <button type="button" data-nf="empty" class="nf-tab min-h-[28px] rounded-full text-light-on-surface-variant px-2 font-body text-label-sm">Empty</button>
+          <button type="button" data-nf="error" class="nf-tab min-h-[28px] rounded-full text-light-on-surface-variant px-2 font-body text-label-sm">Error</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-4 flex flex-col gap-3">
+      <!-- FEED STATE -->
+      <section id="nf-feed" class="nf-panel flex flex-col gap-3">
+        <!-- Unread 1 -->
+        <a href="../buyer-search-results/BuyerSearchResults.html" class="block rounded-md bg-light-surface-container-low border border-light-primary p-4 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-full bg-light-primary text-light-on-primary px-2.5 py-0.5 font-body text-label-sm" data-design-text-token="label-sm">Unread</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Today</span>
+          </div>
+          <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">2 new matches for &#39;Mumbai · ₹ 10 Cr+ · 4+ beds&#39;</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">The Palm Villa, Juhu</p>
+        </a>
+
+        <!-- Unread 2 -->
+        <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="block rounded-md bg-light-surface-container-low border border-light-primary p-4 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-full bg-light-primary text-light-on-primary px-2.5 py-0.5 font-body text-label-sm" data-design-text-token="label-sm">Unread</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Yesterday</span>
+          </div>
+          <p class="font-body text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">New listing in Goa matching &#39;Assagao · Villa&#39;</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Villa Veda · Price on request</p>
+        </a>
+
+        <!-- Read 3 -->
+        <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="block rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Read</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">18 Dec 2026</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">1 new match for &#39;Bengaluru · Penthouse&#39;</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Indiranagar Penthouse · ₹ 9.4 Cr</p>
+        </a>
+      </section>
+
+      <!-- EMPTY STATE -->
+      <section id="nf-empty" hidden class="nf-panel rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-2">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">No new alerts right now</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          We&#39;ll show matching homes here when new listings are published.
+        </p>
+      </section>
+
+      <!-- ERROR STATE -->
+      <section id="nf-error" hidden class="nf-panel rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col items-start gap-3">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Couldn&#39;t load notifications</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Check your connection and try again.</p>
+        <button type="button" id="retry-nf" class="min-h-[48px] rounded-full bg-light-surface-container border border-light-outline-variant px-6 font-body text-label-lg text-light-on-surface">Retry</button>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.nf-tab');
+      var panels = document.querySelectorAll('.nf-panel');
+      function setPanel(mode) {
+        tabs.forEach(function (t) {
+          var on = t.getAttribute('data-nf') === mode;
+          t.classList.toggle('bg-light-primary', on);
+          t.classList.toggle('text-light-on-primary', on);
+          t.classList.toggle('text-light-on-surface-variant', !on);
+        });
+        panels.forEach(function (p) { p.setAttribute('hidden', ''); });
+        var target = document.getElementById('nf-' + mode);
+        if (target) target.removeAttribute('hidden');
+      }
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () { setPanel(tab.getAttribute('data-nf')); });
+      });
+      document.getElementById('retry-nf').addEventListener('click', function () { setPanel('feed'); });
+    })();
+  </script>
+
+
+</body></html>

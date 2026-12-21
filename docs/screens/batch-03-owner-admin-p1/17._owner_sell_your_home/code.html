@@ -1,0 +1,319 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Your Home — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="px-page-margin pt-6 pb-4 flex flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">Private owner</span>
+        <div class="inline-flex rounded-full bg-light-surface-container border border-light-outline-variant p-0.5">
+          <button type="button" data-sell-view="form" class="sell-tab min-h-[32px] rounded-full bg-light-primary text-light-on-primary px-3 font-body text-label-sm">Form</button>
+          <button type="button" data-sell-view="sent" class="sell-tab min-h-[32px] rounded-full text-light-on-surface-variant px-3 font-body text-label-sm">Submitted</button>
+        </div>
+      </div>
+      <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Sell your home</h1>
+      <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+        Share your property details. Monument forwards your request as a Vendor Lead to verified agencies operating in your city.
+      </p>
+    </header>
+
+    <main class="flex-1 px-page-margin flex flex-col gap-5">
+      <!-- FORM VIEW -->
+      <section id="sell-form-view" class="flex flex-col gap-5">
+        <!-- Rule Note -->
+        <aside class="rounded-md bg-light-surface-container border border-light-outline-variant p-3.5 flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0 mt-0.5" aria-hidden="true">info</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Private owners do not publish listings directly. Approved agencies in your city review your request.
+          </p>
+        </aside>
+
+        <!-- Unverified Email Notice -->
+        <aside class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3.5 flex items-center justify-between gap-3">
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Your email isn&#39;t verified yet. You can still submit this request; it will reach agencies marked as unverified.
+          </p>
+          <a href="../verify-email/VerifyEmail.html" class="min-h-[40px] inline-flex items-center font-body text-label-md text-light-on-surface underline underline-offset-4 shrink-0">Verify email</a>
+        </aside>
+
+        <form class="flex flex-col gap-5" onsubmit="return false;">
+          <!-- City Selector -->
+          <div class="flex flex-col gap-2">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">City</span>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" class="city-chip min-h-[44px] rounded-full bg-light-primary text-light-on-primary px-4 font-body text-label-md">Mumbai</button>
+              <button type="button" class="city-chip min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Delhi NCR</button>
+              <button type="button" class="city-chip min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Bengaluru</button>
+              <button type="button" class="city-chip min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Goa</button>
+            </div>
+          </div>
+
+          <!-- Locality -->
+          <div class="flex flex-col gap-1.5">
+            <label for="owner-locality" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Locality / neighbourhood</label>
+            <input id="owner-locality" type="text" value="Bandra West" class="min-h-[48px] w-full rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </div>
+
+          <!-- Property Type -->
+          <div class="flex flex-col gap-2">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Property type</span>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" class="type-chip min-h-[40px] rounded-full bg-light-primary text-light-on-primary px-4 font-body text-label-md">Villa</button>
+              <button type="button" class="type-chip min-h-[40px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Penthouse</button>
+              <button type="button" class="type-chip min-h-[40px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Apartment</button>
+              <button type="button" class="type-chip min-h-[40px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Estate</button>
+              <button type="button" class="type-chip min-h-[40px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Bungalow</button>
+              <button type="button" class="type-chip min-h-[40px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Townhouse</button>
+            </div>
+          </div>
+
+          <!-- Estimated Price -->
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="owner-price" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Estimated price (₹)</label>
+              <input id="owner-price" type="text" inputmode="numeric" value="280000000" class="min-h-[48px] w-full rounded bg-light-surface border border-light-outline-variant px-3.5 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Preview: ₹ 28 Cr</p>
+            </div>
+            <label class="min-h-[44px] flex items-center justify-between gap-3 pt-2 border-t border-light-outline-variant cursor-pointer">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Not sure yet</span>
+              <input type="checkbox" class="h-5 w-5 rounded border-light-outline text-light-primary focus:ring-0">
+            </label>
+          </div>
+
+          <!-- Area (sq ft) -->
+          <div class="flex flex-col gap-1.5">
+            <label for="owner-area" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Area (sq ft)</label>
+            <input id="owner-area" type="number" value="5500" class="min-h-[48px] w-full rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">≈ 611 sq yd (1 sq yd = 9 sq ft)</p>
+          </div>
+
+          <!-- Bedrooms & Bathrooms -->
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="owner-beds" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Bedrooms</label>
+              <input id="owner-beds" type="number" value="4" class="min-h-[48px] w-full rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="owner-baths" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Bathrooms</label>
+              <input id="owner-baths" type="number" value="4" class="min-h-[48px] w-full rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+            </div>
+          </div>
+
+          <!-- Additional Notes -->
+          <div class="flex flex-col gap-1.5">
+            <label for="owner-notes" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Additional notes &amp; highlights (optional)</label>
+            <textarea id="owner-notes" rows="3" placeholder="Plot size, sea or garden view, occupancy status, preferred agency timing" class="w-full rounded bg-light-surface-container-low border border-light-outline-variant p-3.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">Corner plot with mature garden, sea-breeze terrace, vacant possession available in 60 days.</textarea>
+          </div>
+
+          <!-- Duplicate Helper Note -->
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Sending a duplicate request to the same agencies within 7 days is still delivered but flagged as a duplicate.
+          </p>
+
+          <!-- Submit Request CTA -->
+          <button type="button" id="submit-owner-request" class="w-full min-h-[48px] rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg">
+            Submit request
+          </button>
+        </form>
+      </section>
+
+      <!-- CONFIRMATION VIEW (17b) -->
+      <section id="sell-sent-view" hidden class="flex flex-col gap-5 pt-2">
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-4">
+          <div class="w-12 h-12 rounded-full bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check</span>
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <h2 class="font-display text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Request submitted</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Sent as a Vendor Lead to verified agencies in Mumbai.
+            </p>
+          </div>
+          <div class="border-t border-light-outline-variant pt-4 grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Property</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Bandra West Villa</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">City</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Mumbai</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Estimated price</span>
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">₹ 28 Cr</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Date submitted</span>
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">21 Dec 2026</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="flex flex-col gap-3">
+          <a href="../owner-requests/OwnerMyRequests.html" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg">
+            View my requests
+          </a>
+          <button type="button" id="reset-owner-request" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface px-6 py-3.5 font-body text-label-lg">
+            Submit another request
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Owner Bottom Navigation (3 destinations: Sell, Requests, Account) -->
+    <nav aria-label="Owner navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-4 py-2 flex items-center justify-around z-20">
+      <a href="../owner-sell/OwnerSellYourHome.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">sell</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Sell</span>
+      </a>
+      <a href="../owner-requests/OwnerMyRequests.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">assignment</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Requests</span>
+      </a>
+      <a href="../owner-account/OwnerAccount.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Account</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var formView = document.getElementById('sell-form-view');
+      var sentView = document.getElementById('sell-sent-view');
+      var tabs = document.querySelectorAll('.sell-tab');
+      function setView(mode) {
+        tabs.forEach(function (t) {
+          var active = t.getAttribute('data-sell-view') === mode;
+          t.classList.toggle('bg-light-primary', active);
+          t.classList.toggle('text-light-on-primary', active);
+          t.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        if (mode === 'sent') {
+          formView.setAttribute('hidden', '');
+          sentView.removeAttribute('hidden');
+        } else {
+          sentView.setAttribute('hidden', '');
+          formView.removeAttribute('hidden');
+        }
+      }
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () { setView(tab.getAttribute('data-sell-view')); });
+      });
+      document.getElementById('submit-owner-request').addEventListener('click', function () { setView('sent'); });
+      document.getElementById('reset-owner-request').addEventListener('click', function () { setView('form'); });
+    })();
+  </script>
+
+
+</body></html>

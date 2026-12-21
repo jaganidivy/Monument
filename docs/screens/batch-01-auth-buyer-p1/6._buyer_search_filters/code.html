@@ -1,0 +1,244 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search &amp; Filters — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-5 pb-3 border-b border-light-outline-variant flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <a href="../buyer-home/BuyerHome.html" aria-label="Back" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Find your <em class="italic">residence</em></h1>
+      </div>
+      <button id="resetAllBtn" type="button" class="min-h-[44px] px-2 font-body text-label-md text-light-on-surface-variant underline underline-offset-4 hover:text-light-on-surface shrink-0">
+        <span data-design-text-token="label-md">Reset all</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-page-margin py-5 flex flex-col gap-6">
+      <!-- Keyword Search -->
+      <div class="flex items-center gap-2.5 rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-1.5">
+        <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">search</span>
+        <input type="search" placeholder="Search city or locality (e.g. Worli, Assagao)" aria-label="Search city or locality" class="w-full min-h-[44px] bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+      </div>
+
+      <!-- Region / City Chips (Sales Only — NO Buy/Rent/New tabs) -->
+      <section class="flex flex-col gap-2.5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Region</h2>
+          <button type="button" class="font-body text-label-md text-light-on-surface-variant underline underline-offset-4">Clear</button>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" class="filter-chip min-h-[44px] rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-4 py-2 font-body text-label-md">All cities</button>
+          <button type="button" class="filter-chip min-h-[44px] rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-body text-label-md">Mumbai</button>
+          <button type="button" class="filter-chip min-h-[44px] rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-4 py-2 font-body text-label-md">Delhi NCR</button>
+          <button type="button" class="filter-chip min-h-[44px] rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-4 py-2 font-body text-label-md">Bengaluru</button>
+          <button type="button" class="filter-chip min-h-[44px] rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-4 py-2 font-body text-label-md">Goa</button>
+        </div>
+      </section>
+
+      <!-- Price Range -->
+      <section class="flex flex-col gap-3 border-t border-light-outline-variant pt-5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Price range</h2>
+          <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">₹ 5 Cr — ₹ 50 Cr+</span>
+        </div>
+        <input type="range" min="5" max="50" value="30" aria-label="Maximum price in crore" class="w-full accent-light-primary">
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 py-2.5 flex flex-col gap-0.5">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Min</span>
+            <span class="font-body text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">₹ 5 Cr</span>
+          </div>
+          <div class="rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 py-2.5 flex flex-col gap-0.5">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Max</span>
+            <span class="font-body text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">₹ 50 Cr+</span>
+          </div>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Properties marked &#39;Price on request&#39; are excluded when a price filter is set.
+        </p>
+      </section>
+
+      <!-- Bedrooms -->
+      <section class="flex flex-col gap-2.5 border-t border-light-outline-variant pt-5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Bedrooms</h2>
+          <button type="button" class="font-body text-label-md text-light-on-surface-variant underline underline-offset-4">Clear</button>
+        </div>
+        <div class="grid grid-cols-6 gap-1.5">
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface">Any</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">1+</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">2+</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">3+</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-body text-label-md tabular-nums">4+</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">5+</button>
+        </div>
+      </section>
+
+      <!-- Bathrooms -->
+      <section class="flex flex-col gap-2.5 border-t border-light-outline-variant pt-5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Bathrooms</h2>
+          <button type="button" class="font-body text-label-md text-light-on-surface-variant underline underline-offset-4">Clear</button>
+        </div>
+        <div class="grid grid-cols-6 gap-1.5">
+          <button type="button" class="min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-body text-label-md">Any</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">1+</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">2+</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">3+</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">4+</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface tabular-nums">5+</button>
+        </div>
+      </section>
+
+      <!-- Property Type -->
+      <section class="flex flex-col gap-2.5 border-t border-light-outline-variant pt-5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Property type</h2>
+          <button type="button" class="font-body text-label-md text-light-on-surface-variant underline underline-offset-4">Clear</button>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" class="min-h-[44px] rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-body text-label-md">Penthouse</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-body text-label-md text-light-on-surface">Villa</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-body text-label-md text-light-on-surface">Apartment</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-body text-label-md text-light-on-surface">Estate</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-body text-label-md text-light-on-surface">Bungalow</button>
+          <button type="button" class="min-h-[44px] rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-body text-label-md text-light-on-surface">Townhouse</button>
+        </div>
+      </section>
+
+      <!-- Area Unit Preference -->
+      <section class="flex items-center justify-between border-t border-light-outline-variant pt-5">
+        <div class="flex flex-col gap-0.5">
+          <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Area unit</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1 sq yd = 9 sq ft</span>
+        </div>
+        <div class="inline-flex rounded-full bg-light-surface-container border border-light-outline-variant p-1">
+          <button type="button" class="min-h-[36px] rounded-full bg-light-primary text-light-on-primary px-3.5 font-body text-label-md">sq ft</button>
+          <button type="button" class="min-h-[36px] rounded-full text-light-on-surface-variant px-3.5 font-body text-label-md">sq yd</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Primary CTA -->
+    <footer class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-page-margin py-3 z-20">
+      <a href="../buyer-search-results/BuyerSearchResults.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg tabular-nums">
+        <span data-design-text-token="label-lg">Show 18 homes</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>

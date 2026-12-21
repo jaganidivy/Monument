@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Listing — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-28" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="px-page-margin pt-4 pb-3 border-b border-light-outline-variant flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <a href="../admin-approvals/AdminApprovalsQueue.html" class="min-h-[48px] min-w-[48px] inline-flex items-center justify-center rounded-full text-light-on-surface" aria-label="Back to Approvals">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Review listing</h1>
+      </div>
+      <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Pending review</span>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-4 flex flex-col gap-5">
+      <!-- State Toggle for Eligibility Rule I5 -->
+      <div class="grid grid-cols-2 gap-1.5 p-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+        <button type="button" data-elig="ok" class="elig-tab min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-body text-label-md">Eligible (5 photos)</button>
+        <button type="button" data-elig="blocked" class="elig-tab min-h-[36px] rounded-full text-light-on-surface-variant font-body text-label-md">Blocked (1 photo)</button>
+      </div>
+
+      <!-- Photo Preview Gallery -->
+      <div class="relative rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container aspect-[4/3]">
+        <img src="images/image_1.png" alt="Villa Veda in Assagao, Goa" class="w-full h-full object-cover">
+        <span id="photo-counter" class="absolute bottom-3 right-3 rounded-full bg-light-inverse-surface/85 px-3 py-1 font-body text-label-sm text-light-inverse-on-surface tabular-nums">1 / 5</span>
+      </div>
+
+      <!-- Publishing Eligibility Checklist (Rule I5) -->
+      <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-2.5">
+        <h2 class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">Publishing checklist</h2>
+        <div class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">check_circle</span>
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Agent is approved</span>
+        </div>
+        <div id="check-photos-ok" class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">check_circle</span>
+          <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">5 / 8 photos — meets minimum (2+)</span>
+        </div>
+        <div id="check-photos-fail" hidden class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-title-md text-light-error" aria-hidden="true">cancel</span>
+          <span class="font-body text-body-md text-light-error tabular-nums" data-design-text-token="body-md">Only 1 photo — cannot approve</span>
+        </div>
+      </article>
+
+      <!-- Listing Facts Card -->
+      <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3">
+        <div class="flex flex-col gap-0.5">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Villa Veda</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Villa · Assagao, Goa</p>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-3 flex flex-col gap-1">
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Internal asking price</span>
+          <span class="font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">₹ 14.2 Cr</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hidden from buyers — displays as &#34;Price on request&#34;</span>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-3 grid grid-cols-2 gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Area</span>
+            <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">5,800 sq ft (644 sq yd)</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Configuration</span>
+            <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">4 Beds · 5 Baths</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Coordinates</span>
+            <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">15.5937, 73.7695</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Assigned agent</span>
+            <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Ananya Mehta · Malabar Crest Advisory</span>
+          </div>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-3 flex flex-col gap-1">
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Description</span>
+          <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm">
+            Restored Portuguese-Goan courtyard villa set within mature banyan gardens in Assagao, featuring a 16-metre basalt pool and private guest pavilion.
+          </p>
+        </div>
+      </article>
+
+      <!-- Optional Rejection Note -->
+      <div class="flex flex-col gap-1.5">
+        <label for="listing-reject-note" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Rejection note / reason (if rejecting)</label>
+        <textarea id="listing-reject-note" rows="2" placeholder="Explain what the agent should fix before resubmitting" class="w-full rounded bg-light-surface-container-low border border-light-outline-variant p-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0"></textarea>
+      </div>
+    </main>
+
+    <!-- Fixed Bottom Decision Bar -->
+    <footer class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-page-margin py-3 flex flex-col gap-1.5 z-20">
+      <p id="blocked-reason" hidden class="font-body text-label-sm text-light-error text-center" data-design-text-token="label-sm">Cannot approve: at least 2 photos are required.</p>
+      <div class="flex items-center gap-3">
+        <a href="../admin-approvals/AdminApprovalsQueue.html" class="flex-1 min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface px-4 font-body text-label-lg">Reject</a>
+        <button type="button" id="approve-listing-btn" class="flex-[1.3] min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-4 font-body text-label-lg whitespace-nowrap">Approve &amp; publish</button>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.elig-tab');
+      var okRow = document.getElementById('check-photos-ok');
+      var failRow = document.getElementById('check-photos-fail');
+      var counter = document.getElementById('photo-counter');
+      var approveBtn = document.getElementById('approve-listing-btn');
+      var blockedReason = document.getElementById('blocked-reason');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var mode = tab.getAttribute('data-elig');
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.classList.toggle('bg-light-primary', on);
+            t.classList.toggle('text-light-on-primary', on);
+            t.classList.toggle('text-light-on-surface-variant', !on);
+          });
+          if (mode === 'blocked') {
+            okRow.setAttribute('hidden', '');
+            failRow.removeAttribute('hidden');
+            blockedReason.removeAttribute('hidden');
+            counter.textContent = '1 / 1';
+            approveBtn.setAttribute('disabled', '');
+            approveBtn.classList.add('opacity-40', 'cursor-not-allowed');
+          } else {
+            failRow.setAttribute('hidden', '');
+            okRow.removeAttribute('hidden');
+            blockedReason.setAttribute('hidden', '');
+            counter.textContent = '1 / 5';
+            approveBtn.removeAttribute('disabled');
+            approveBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

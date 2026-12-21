@@ -1,0 +1,28 @@
+# Monument Supabase CLI configuration
+# Free-plan project; migrations in supabase/migrations/ are the sole source of truth (architecture.md I13).
+
+project_id = "monument"
+
+[api]
+enabled = true
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 100
+
+[db]
+major_version = 15
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed/seed.sql"]
+
+[auth]
+enabled = true
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[auth.email]
+enabled = true
+# Email confirmation required for real accounts (project.md §11, flow D).
+# Configure custom Gmail SMTP in the Supabase dashboard (never commit SMTP password here).
+enable_confirmations = true

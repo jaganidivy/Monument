@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Monument",
+    "slug": "monument",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "monument",
+    "userInterfaceStyle": "automatic",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "in.monument.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-sqlite",
+      "expo-font",
+      "expo-splash-screen"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

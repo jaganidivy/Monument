@@ -1,0 +1,280 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Send Inquiry — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-10" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-5 pb-4 border-b border-light-outline-variant flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <a href="../buyer-property-detail/BuyerPropertyDetail.html" aria-label="Back to residence" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </a>
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Send inquiry</h1>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-5 flex flex-col gap-5">
+      <!-- State Switcher: Signed In / Signed Out / Sent -->
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+        <button type="button" data-inq-state="signed-in" class="inq-tab min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-body text-label-md">Form</button>
+        <button type="button" data-inq-state="signed-out" class="inq-tab min-h-[36px] rounded-full text-light-on-surface-variant font-body text-label-md">Signed out</button>
+        <button type="button" data-inq-state="sent" class="inq-tab min-h-[36px] rounded-full text-light-on-surface-variant font-body text-label-md">Sent</button>
+      </div>
+
+      <!-- STATE 1: Signed-In Inquiry Form -->
+      <section id="inq-signed-in" class="inq-panel flex flex-col gap-4">
+        <!-- Listing Summary Header -->
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3.5 flex items-center gap-3.5">
+          <img src="images/image_1.png" alt="Sea Crest Residence" class="w-16 h-16 rounded object-cover shrink-0">
+          <div class="flex flex-col gap-0.5 min-w-0">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Sea Crest Residence</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Worli, Mumbai · ₹ 18.5 Cr</p>
+            <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Malabar Crest Advisory</p>
+          </div>
+        </article>
+
+        <!-- Read-Only Sender Identity -->
+        <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3.5 flex items-center justify-between gap-2">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sending as</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Arjun Singhania · arjun.singhania@domain.in</span>
+          </div>
+          <span class="inline-flex items-center rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-md text-light-on-surface-variant shrink-0" data-design-text-token="label-md">Unverified</span>
+        </div>
+
+        <!-- Unverified Email Notice -->
+        <aside class="rounded-md bg-light-surface-container border border-light-outline-variant p-4 flex items-start gap-3">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface shrink-0 mt-0.5" aria-hidden="true">info</span>
+          <div class="flex flex-col gap-1.5">
+            <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm">
+              Your email isn&#39;t verified yet. You can still send this inquiry; it will be sent to the agency marked as unverified.
+            </p>
+            <a href="../verify-email/VerifyEmail.html" class="self-start font-body text-label-md text-light-on-surface underline underline-offset-4 py-1" data-design-text-token="label-md">Verify email</a>
+          </div>
+        </aside>
+
+        <form id="buyerInquiryForm" class="flex flex-col gap-4">
+          <!-- Optional Intent Checkboxes -->
+          <fieldset class="flex flex-col gap-2">
+            <legend class="font-body text-label-md text-light-on-surface pb-1" data-design-text-token="label-md">Intent (optional)</legend>
+            <label class="min-h-[44px] flex items-center gap-3 rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 py-2">
+              <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Request private viewing</span>
+            </label>
+            <label class="min-h-[44px] flex items-center gap-3 rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 py-2">
+              <input type="checkbox" class="rounded text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Ask for floor plan</span>
+            </label>
+            <label class="min-h-[44px] flex items-center gap-3 rounded bg-light-surface-container-low border border-light-outline-variant px-3.5 py-2">
+              <input type="checkbox" class="rounded text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Confirm availability</span>
+            </label>
+          </fieldset>
+
+          <!-- Required Message -->
+          <label class="w-full flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Message (required)</span>
+            <textarea rows="4" required placeholder="Introduce yourself and share what you would like to know about this residence, or your preferred viewing window." class="w-full rounded bg-light-surface-container-low border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          </label>
+
+          <!-- Duplicate & Privacy Notes -->
+          <div class="flex flex-col gap-1">
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Sending another inquiry on the same home within 7 days is still delivered, marked as a duplicate.
+            </p>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Your message is shared directly with the listing agency. Contact details are not posted publicly.
+            </p>
+          </div>
+
+          <button type="submit" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg">
+            <span data-design-text-token="label-lg">Send inquiry</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- STATE 2: Signed-Out Gate -->
+      <section id="inq-signed-out" hidden class="inq-panel rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-4 text-center">
+        <span class="material-symbols-outlined text-headline-lg text-light-on-surface mx-auto" aria-hidden="true">lock</span>
+        <div class="flex flex-col gap-1.5">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sign in to inquire</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Sign in or create an account so verified agencies can respond to your request.
+          </p>
+        </div>
+        <div class="flex flex-col gap-2.5 pt-2">
+          <a href="../welcome-sign-in/WelcomeSignIn.html" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg">
+            <span data-design-text-token="label-lg">Sign in</span>
+          </a>
+          <a href="../sign-up/SignUp.html" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface px-6 py-3.5 font-body text-label-lg">
+            <span data-design-text-token="label-lg">Create account</span>
+          </a>
+          <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="w-full min-h-[48px] inline-flex items-center justify-center font-body text-label-lg text-light-on-surface-variant">
+            <span data-design-text-token="label-lg">Cancel</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- STATE 3: Confirmation -->
+      <section id="inq-sent" hidden class="inq-panel rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-4">
+        <div class="w-12 h-12 rounded-full bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">check</span>
+        </div>
+        <div class="flex flex-col gap-1">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Inquiry sent</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Your request for <strong class="font-medium text-light-on-surface">Sea Crest Residence</strong> has been delivered to <strong class="font-medium text-light-on-surface">Malabar Crest Advisory</strong>.
+          </p>
+          <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums pt-1" data-design-text-token="body-sm">Sent 21 Dec 2026 · 11:12 AM</span>
+        </div>
+        <div class="flex flex-col gap-2.5 pt-2">
+          <a href="../buyer-my-inquiries/BuyerMyInquiries.html" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg">
+            <span data-design-text-token="label-lg">View my inquiries</span>
+          </a>
+          <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface px-6 py-3.5 font-body text-label-lg">
+            <span data-design-text-token="label-lg">Back to listing</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.inq-tab');
+      var panels = document.querySelectorAll('.inq-panel');
+      function setInqState(s) {
+        tabs.forEach(function (t) {
+          var active = t.getAttribute('data-inq-state') === s;
+          t.classList.toggle('bg-light-primary', active);
+          t.classList.toggle('text-light-on-primary', active);
+          t.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        panels.forEach(function (p) {
+          if (p.id === 'inq-' + s) p.removeAttribute('hidden');
+          else p.setAttribute('hidden', '');
+        });
+      }
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () { setInqState(t.getAttribute('data-inq-state')); });
+      });
+      document.getElementById('buyerInquiryForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        setInqState('sent');
+      });
+    })();
+  </script>
+
+
+</body></html>

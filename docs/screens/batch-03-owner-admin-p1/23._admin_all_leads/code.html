@@ -1,0 +1,318 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Leads — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="px-page-margin pt-6 pb-4 flex flex-col gap-3">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex flex-col gap-0.5">
+          <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">All leads</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums text-balance" data-design-text-token="body-sm">68 total leads · 14 Vendor Leads</p>
+        </div>
+        <div class="inline-flex rounded-full bg-light-surface-container border border-light-outline-variant p-0.5">
+          <button type="button" data-al-mode="list" class="al-mode min-h-[32px] rounded-full bg-light-primary text-light-on-primary px-2.5 font-body text-label-sm">List</button>
+          <button type="button" data-al-mode="empty" class="al-mode min-h-[32px] rounded-full text-light-on-surface-variant px-2.5 font-body text-label-sm">Empty</button>
+          <button type="button" data-al-mode="error" class="al-mode min-h-[32px] rounded-full text-light-on-surface-variant px-2.5 font-body text-label-sm">Error</button>
+        </div>
+      </div>
+
+      <!-- Kind Filter Chips -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1 -mx-page-margin px-page-margin">
+        <button type="button" data-al-filter="all" class="al-tab min-h-[40px] shrink-0 rounded-full bg-light-primary text-light-on-primary px-4 font-body text-label-md">All</button>
+        <button type="button" data-al-filter="inquiry" class="al-tab min-h-[40px] shrink-0 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Inquiries</button>
+        <button type="button" data-al-filter="vendor" class="al-tab min-h-[40px] shrink-0 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Vendor Leads</button>
+        <button type="button" data-al-filter="nonbillable" class="al-tab min-h-[40px] shrink-0 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant px-4 font-body text-label-md">Non-billable / Unpaid</button>
+      </div>
+
+      <!-- City Filter Pills -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1 -mx-page-margin px-page-margin">
+        <button type="button" class="min-h-[36px] shrink-0 rounded-full bg-light-surface-container-low border border-light-primary text-light-on-surface px-3.5 font-body text-label-sm">All cities</button>
+        <button type="button" class="min-h-[36px] shrink-0 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-3.5 font-body text-label-sm">Mumbai</button>
+        <button type="button" class="min-h-[36px] shrink-0 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-3.5 font-body text-label-sm">Delhi NCR</button>
+        <button type="button" class="min-h-[36px] shrink-0 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-3.5 font-body text-label-sm">Bengaluru</button>
+        <button type="button" class="min-h-[36px] shrink-0 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-3.5 font-body text-label-sm">Goa</button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin flex flex-col gap-3">
+      <!-- LIST STATE (Read-Only) -->
+      <section id="al-list" class="al-panel flex flex-col gap-3">
+        <!-- 1. Inquiry · Billable -->
+        <details data-al-tags="inquiry" class="al-row rounded-md bg-light-surface-container-low border border-light-outline-variant p-4">
+          <summary class="list-none cursor-pointer flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">Inquiry</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">21 Dec, 10:42 AM</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Rohan Kapoor</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">To Ananya Mehta · Malabar Crest Advisory</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sea Crest Residence · Worli, Mumbai</span>
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Billable</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant underline underline-offset-4">Details</span>
+            </div>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-light-outline-variant font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Interested in a private viewing next Thursday afternoon. Looking for a sea-facing residence with private lift access.
+          </p>
+        </details>
+
+        <!-- 2. Vendor Lead · Unpaid · Not charged -->
+        <details data-al-tags="vendor nonbillable" class="al-row rounded-md bg-light-surface-container-low border border-light-outline-variant p-4">
+          <summary class="list-none cursor-pointer flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-light-primary text-light-on-primary px-2.5 py-0.5 font-body text-label-sm" data-design-text-token="label-sm">Vendor Lead</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">20 Dec, 4:15 PM</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Vikramaditya Rao</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Routed to Mumbai approved agents</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bandra West, Mumbai · Villa</span>
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Unpaid · Not charged</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant underline underline-offset-4">Details</span>
+            </div>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-light-outline-variant font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Corner plot with mature garden, sea-breeze terrace, vacant possession available in 60 days. Est. ₹ 28 Cr.
+          </p>
+        </details>
+
+        <!-- 3. Inquiry · Duplicate · Not charged -->
+        <details data-al-tags="inquiry nonbillable" class="al-row rounded-md bg-light-surface-container-low border border-light-outline-variant p-4">
+          <summary class="list-none cursor-pointer flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">Inquiry</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">16 Dec, 11:05 AM</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Siddharth Menon</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">To Ananya Mehta · Malabar Crest Advisory</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sea Crest Residence · Worli, Mumbai</span>
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Duplicate · Not charged</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant underline underline-offset-4">Details</span>
+            </div>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-light-outline-variant font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Following up on earlier inquiry regarding parking allocation and society maintenance charges.
+          </p>
+        </details>
+
+        <!-- 4. Inquiry · Unverified · Not charged -->
+        <details data-al-tags="inquiry nonbillable" class="al-row rounded-md bg-light-surface-container-low border border-light-outline-variant p-4">
+          <summary class="list-none cursor-pointer flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">Inquiry</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">14 Dec, 6:20 PM</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Kabir Malhotra</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">To Ananya Mehta · Malabar Crest Advisory</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Villa Veda · Assagao, Goa</span>
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Unverified · Not charged</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant underline underline-offset-4">Details</span>
+            </div>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-light-outline-variant font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Could you share the asking price and title deed summary for Villa Veda?
+          </p>
+        </details>
+      </section>
+
+      <!-- EMPTY STATE -->
+      <section id="al-empty" hidden class="al-panel rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-2">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">No leads match these filters</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Try clearing the kind or city filter.</p>
+      </section>
+
+      <!-- ERROR STATE -->
+      <section id="al-error" hidden class="al-panel rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col items-start gap-3">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Couldn&#39;t load leads</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Please check your connection and try again.</p>
+        <button type="button" id="retry-all-leads" class="min-h-[48px] rounded-full bg-light-surface-container border border-light-outline-variant px-6 font-body text-label-lg text-light-on-surface">Retry</button>
+      </section>
+    </main>
+
+    <!-- Admin Bottom Navigation (4 destinations: Overview, Approvals, Leads, Account) -->
+    <nav aria-label="Admin navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-2 py-2 flex items-center justify-around z-20">
+      <a href="../admin-overview/AdminOverview.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">dashboard</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Overview</span>
+      </a>
+      <a href="../admin-approvals/AdminApprovalsQueue.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fact_check</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Approvals</span>
+      </a>
+      <a href="../admin-leads/AdminAllLeads.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">inbox</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Leads</span>
+      </a>
+      <a href="../admin-account/AdminAccount.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Account</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.al-tab');
+      var rows = document.querySelectorAll('.al-row');
+      var modes = document.querySelectorAll('.al-mode');
+      var panels = document.querySelectorAll('.al-panel');
+
+      function setMode(mode) {
+        modes.forEach(function (m) {
+          var on = m.getAttribute('data-al-mode') === mode;
+          m.classList.toggle('bg-light-primary', on);
+          m.classList.toggle('text-light-on-primary', on);
+          m.classList.toggle('text-light-on-surface-variant', !on);
+        });
+        panels.forEach(function (p) { p.setAttribute('hidden', ''); });
+        var target = document.getElementById('al-' + mode);
+        if (target) target.removeAttribute('hidden');
+      }
+
+      modes.forEach(function (m) {
+        m.addEventListener('click', function () { setMode(m.getAttribute('data-al-mode')); });
+      });
+      document.getElementById('retry-all-leads').addEventListener('click', function () { setMode('list'); });
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-al-filter');
+          tabs.forEach(function (t) {
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('bg-light-surface-container', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          });
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          tab.classList.remove('bg-light-surface-container', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          rows.forEach(function (row) {
+            var tags = row.getAttribute('data-al-tags') || '';
+            if (filter === 'all' || tags.indexOf(filter) !== -1) row.removeAttribute('hidden');
+            else row.setAttribute('hidden', '');
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

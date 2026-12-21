@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sea Crest Residence — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <main class="flex-1 flex flex-col">
+      <!-- Swipeable Photo Gallery (2-8 photos rule: 1 / 6) -->
+      <section aria-label="Property gallery" class="relative">
+        <img id="detailHero" src="images/image_1.png" alt="Sea Crest Residence terrace overlooking Worli, Mumbai" class="w-full h-80 object-cover">
+        <div class="absolute top-4 inset-x-4 flex items-center justify-between">
+          <a href="../buyer-search-results/BuyerSearchResults.html" aria-label="Back to results" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          </a>
+          <button type="button" aria-label="Share residence" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">ios_share</span>
+          </button>
+        </div>
+        <div class="absolute bottom-3 right-4 rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-3 py-1 font-body text-label-md tabular-nums flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">photo_library</span>
+          <span id="galleryCount">1 / 6</span>
+        </div>
+      </section>
+
+      <!-- Thumbnail Switcher -->
+      <div class="px-page-margin pt-3 flex items-center gap-2">
+        <button type="button" data-src="https://lh3.googleusercontent.com/aida/ALJJyrC4eLfYDaicmlXAqqOo9e8eUaH9C4vz-J7Q3QPuxqhK1R7E0M0azVz9kPchoxMU6E6zT-JCae0XSLbXTh3uc7JJNIfnDYH2O30q_yhJz1jeMtJhc1P1ud7mmLRLWCZ8mCKVb2jIE4c6-A7exSI4i5VtdQ3nCpygPxLgJd-yCqAfHz7vegqTwa91ppAadz_p6RV-O0qwNuUoD9maSEhomBgA9Uy9jqlRDdEd8QxbA_jsCVixkalCoGZCwK7jaApi" data-count="1 / 6" class="gallery-thumb rounded overflow-hidden border-2 border-light-primary" data-stitch-original-data-src="0888723756631a4f===../../images/mumbai_worli_penthouse.jpg">
+          <img src="images/image_1.png" alt="Terrace view" class="w-16 h-12 object-cover">
+        </button>
+        <button type="button" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCdsiPiK2A3lx5QZ_4NF_VzVLw00Zt3rNOcK3RmldeEhJQsoFpzjoyjPQtvTp7FOfiNtJJFdpcmf1JHFMCGNIrdpLUXnOfRPRfcFTb-noLTyTgQMzLAme5FoElZIY6u4YLe7EjGXBXwRsObubKa7TwBAIK-4B-dLJZZB7RSX8b5X363miN2O3OqsOhVmB12ZwZDI7jsUD7WGPkjTovKHaCc0OWe793pTtCzVOFkECe-X6Qksl_qeMSwM372sfWP" data-count="2 / 6" class="gallery-thumb rounded overflow-hidden border border-light-outline-variant opacity-80" data-stitch-original-data-src="e9334be7c6c9dc63===../../images/worli_living_interior.jpg">
+          <img src="images/image_2.png" alt="Living room interior" class="w-16 h-12 object-cover">
+        </button>
+      </div>
+
+      <!-- Location, Title, Price -->
+      <section class="px-page-margin pt-5 pb-5 flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <p class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">location_on</span>
+            <span>Worli, Mumbai</span>
+          </p>
+          <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Penthouse</span>
+        </div>
+
+        <div class="flex items-center justify-between gap-4">
+          <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            Sea Crest <em class="italic">Residence</em>
+          </h1>
+          <span id="priceText" class="font-headline text-headline-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="headline-md">₹ 18.5 Cr</span>
+        </div>
+
+        <!-- 3-Column Specs Summary -->
+        <div class="border-y border-light-outline-variant py-4 grid grid-cols-3 divide-x divide-light-outline-variant">
+          <div class="flex flex-col items-center gap-1 px-2">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">bed</span>
+            <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">4 Beds</span>
+          </div>
+          <div class="flex flex-col items-center gap-1 px-2">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">bathtub</span>
+            <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">4 Baths</span>
+          </div>
+          <div class="flex flex-col items-center gap-1 px-2">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">square_foot</span>
+            <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">4,520 sq ft</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- About this residence -->
+      <section class="px-page-margin pb-6 flex flex-col gap-2 border-b border-light-outline-variant">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">About this residence</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Occupying an entire private floor above Worli Sea Face, Sea Crest Residence pairs Italian travertine floors with a sea-facing terrace, private lift lobby, separate staff quarters, and three covered parking bays.
+          <button id="readMoreBtn" type="button" class="text-light-on-surface underline underline-offset-4 font-medium ml-1">Read more</button>
+        </p>
+        <p id="moreText" hidden class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Floor-to-ceiling low-iron glazing frames uninterrupted views of the Arabian Sea and Bandra-Worli Sea Link at dusk.
+        </p>
+      </section>
+
+      <!-- Features & Amenities -->
+      <section class="px-page-margin py-6 flex flex-col gap-3 border-b border-light-outline-variant">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Features &amp; amenities</h2>
+        <div class="grid grid-cols-2 gap-y-3 gap-x-4">
+          <div class="flex items-center gap-2 text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">waves</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Sea view</span>
+          </div>
+          <div class="flex items-center gap-2 text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">pool</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Private pool</span>
+          </div>
+          <div class="flex items-center gap-2 text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">elevator</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Private elevator</span>
+          </div>
+          <div class="flex items-center gap-2 text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">directions_car</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Covered parking</span>
+          </div>
+          <div class="flex items-center gap-2 text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">shield</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">24/7 security</span>
+          </div>
+          <div class="flex items-center gap-2 text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">deck</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Terrace deck</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location Summary (Text only; no map in Phase 1) -->
+      <section class="px-page-margin py-5 flex flex-col gap-1 border-b border-light-outline-variant">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Location</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Worli Sea Face, South Mumbai, Maharashtra
+        </p>
+      </section>
+
+      <!-- Listed By Card (Strictly NO phone, NO email, NO online dot, NO response time) -->
+      <section class="px-page-margin py-6 flex flex-col gap-3">
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-2">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-md uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-md">Listed by</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Ananya Mehta</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Malabar Crest Advisory</p>
+            </div>
+            <span class="inline-flex items-center rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Verified agency</span>
+          </div>
+          <p class="font-body text-label-md text-light-on-surface-variant border-t border-light-outline-variant pt-2 tabular-nums" data-design-text-token="label-md">
+            Demo RERA: MAHA-DEMO-001
+          </p>
+        </article>
+
+        <p class="font-body text-label-md text-light-on-surface-variant text-center" data-design-text-token="label-md">
+          Sample listing for demonstration purposes only.
+        </p>
+      </section>
+    </main>
+
+    <!-- Fixed Sticky Bottom Bar: Price + Send inquiry ONLY -->
+    <footer class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-4 z-20">
+      <div class="flex flex-col">
+        <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Guide price</span>
+        <span class="font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">₹ 18.5 Cr</span>
+      </div>
+      <a href="../buyer-send-inquiry/BuyerSendInquiry.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg">
+        <span data-design-text-token="label-lg">Send inquiry</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var hero = document.getElementById('detailHero');
+      var count = document.getElementById('galleryCount');
+      document.querySelectorAll('.gallery-thumb').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          hero.src = btn.getAttribute('data-src');
+          count.textContent = btn.getAttribute('data-count');
+        });
+      });
+      var readMore = document.getElementById('readMoreBtn');
+      var more = document.getElementById('moreText');
+      readMore.addEventListener('click', function () {
+        more.removeAttribute('hidden');
+        readMore.setAttribute('hidden', '');
+      });
+    })();
+  </script>
+
+
+</body></html>

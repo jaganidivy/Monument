@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Agent — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="px-page-margin pt-4 pb-3 border-b border-light-outline-variant flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <a href="../admin-approvals/AdminApprovalsQueue.html" class="min-h-[48px] min-w-[48px] inline-flex items-center justify-center rounded-full text-light-on-surface" aria-label="Back to Approvals">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Review agent</h1>
+      </div>
+      <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Pending review</span>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-4 flex flex-col gap-5">
+      <!-- Applicant Details Card -->
+      <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3.5">
+        <div class="flex items-start justify-between gap-3">
+          <div class="flex flex-col gap-0.5">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Devika Singhania</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lutyens Private Realty</p>
+          </div>
+          <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface shrink-0" data-design-text-token="label-sm">Verified</span>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-3 grid grid-cols-1 gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Email address</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">devika@lutyensprivate.in</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Operating city</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Delhi NCR</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Will receive Vendor Leads for this city once approved</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">RERA registration</span>
+            <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">DL-DEMO-204</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Optional demo field — not verified</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Date applied</span>
+            <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">21 Dec 2026</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Consequence Note -->
+      <aside class="rounded-md bg-light-surface-container border border-light-outline-variant p-4 flex items-start gap-2.5">
+        <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0 mt-0.5" aria-hidden="true">info</span>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Approving grants permission to create and publish listings and receive Vendor Leads in Delhi NCR.
+        </p>
+      </aside>
+
+      <!-- Optional Rejection Note -->
+      <div class="flex flex-col gap-1.5">
+        <label for="agent-reject-note" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Rejection note / reason (if rejecting)</label>
+        <textarea id="agent-reject-note" rows="2" placeholder="Optional note shown to the applicant if rejected" class="w-full rounded bg-light-surface-container-low border border-light-outline-variant p-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0"></textarea>
+      </div>
+    </main>
+
+    <!-- Fixed Bottom Decision Bar -->
+    <footer class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-page-margin py-3 flex items-center gap-3 z-20">
+      <a href="../admin-approvals/AdminApprovalsQueue.html" class="flex-1 min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface px-4 font-body text-label-lg">Reject</a>
+      <a href="../admin-approvals/AdminApprovalsQueue.html" class="flex-1 min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-4 font-body text-label-lg">Approve agent</a>
+    </footer>
+  </div>
+
+
+</body></html>

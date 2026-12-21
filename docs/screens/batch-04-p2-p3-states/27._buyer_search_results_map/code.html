@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Results Map — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-20" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="px-page-margin pt-4 pb-3 border-b border-light-outline-variant bg-light-surface flex flex-col gap-3 z-10">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-1 min-w-0">
+          <a href="../buyer-search-results/BuyerSearchResults.html" class="min-h-[48px] min-w-[48px] inline-flex items-center justify-center rounded-full text-light-on-surface shrink-0" aria-label="Back to Search Results">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+          </a>
+          <h1 class="font-headline text-headline-sm text-light-on-surface truncate" data-design-text-token="headline-sm">Residences in Mumbai</h1>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <a href="../buyer-search-filters/BuyerSearchFilters.html" class="min-h-[40px] inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-3 font-body text-label-md text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+            <span>Filter</span>
+          </a>
+          <button type="button" class="min-h-[40px] inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-3 font-body text-label-md text-light-on-surface">
+            <span>Sort</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Segmented Toggle: List / Map (active) -->
+      <div class="grid grid-cols-2 gap-1.5 p-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+        <a href="../buyer-search-results/BuyerSearchResults.html" class="min-h-[36px] inline-flex items-center justify-center rounded-full text-light-on-surface-variant font-body text-label-md">List</a>
+        <span class="min-h-[36px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary font-body text-label-md">Map</span>
+      </div>
+    </header>
+
+    <!-- OpenFreeMap Stylized Neutral Canvas -->
+    <main class="relative flex-1 min-h-[540px] bg-light-surface-container overflow-hidden flex flex-col justify-between p-4">
+      <!-- Subtle Coastline & Road Grid SVG (Neutral Monument Palette, NO Google branding) -->
+      <svg aria-hidden="true" viewBox="0 0 390 540" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+        <rect width="390" height="540" fill="#E7DFD1"></rect>
+        <path d="M0,0 L120,0 C115,90 95,150 110,220 C125,290 90,360 105,440 C115,490 95,520 85,540 L0,540 Z" fill="#EFE8DC"></path>
+        <path d="M110,120 L390,95 M105,230 L390,250 M100,340 L390,310 M180,0 L195,540 M290,0 L270,540" stroke="#DDD4C6" stroke-width="2" fill="none"></path>
+        <path d="M140,175 L340,175 M150,410 L360,430" stroke="#DDD4C6" stroke-width="1.5" fill="none"></path>
+        <text x="200" y="95" fill="#7A7167" font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5">JUHU</text>
+        <text x="210" y="210" fill="#7A7167" font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5">BANDRA WEST</text>
+        <text x="175" y="330" fill="#7A7167" font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5">WORLI</text>
+        <text x="150" y="455" fill="#7A7167" font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5">MALABAR HILL</text>
+      </svg>
+
+      <!-- Top Floating Chips -->
+      <div class="relative z-10 flex flex-col items-center gap-2">
+        <button type="button" class="min-h-[40px] rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 font-body text-label-md text-light-on-surface shadow-sm">
+          Search this area
+        </button>
+        <span class="rounded-full bg-light-surface/90 border border-light-outline-variant px-3 py-1 font-body text-label-sm text-light-on-surface-variant">
+          Hidden-price homes excluded from price filters
+        </span>
+      </div>
+
+      <!-- Price Marker Pins -->
+      <div class="relative z-10 flex-1">
+        <!-- Juhu Pin -->
+        <button type="button" class="map-pin absolute top-8 right-12 min-h-[36px] rounded-full bg-light-surface-container-low border border-light-outline text-light-on-surface px-3 font-body text-label-md tabular-nums shadow-sm">
+          ₹ 32 Cr
+        </button>
+        <!-- Bandra Pin (POR — Hidden Price) -->
+        <button type="button" class="map-pin absolute top-28 left-24 min-h-[36px] rounded-full bg-light-surface-container-low border border-light-outline text-light-on-surface px-3 font-body text-label-md shadow-sm">
+          POR
+        </button>
+        <!-- Worli Pin (Selected Active) -->
+        <button type="button" class="map-pin absolute top-48 left-28 min-h-[40px] rounded-full bg-light-primary text-light-on-primary px-3.5 font-body text-label-md tabular-nums shadow-md ring-2 ring-light-surface">
+          ₹ 18.5 Cr
+        </button>
+        <!-- Malabar Hill Pin -->
+        <button type="button" class="map-pin absolute bottom-12 left-16 min-h-[36px] rounded-full bg-light-surface-container-low border border-light-outline text-light-on-surface px-3 font-body text-label-md tabular-nums shadow-sm">
+          ₹ 12.2 Cr
+        </button>
+      </div>
+
+      <!-- Floating Bottom Preview Card + Mandatory OpenFreeMap Attribution -->
+      <div class="relative z-10 flex flex-col gap-2">
+        <div class="flex justify-end">
+          <span class="rounded bg-light-surface/85 px-2 py-0.5 font-body text-label-sm text-light-on-surface-variant">
+            © OpenStreetMap contributors · OpenFreeMap
+          </span>
+        </div>
+
+        <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="block rounded-md bg-light-surface-container-low border border-light-outline-variant p-3 flex gap-3 shadow-md">
+          <img src="images/image_1.png" alt="Sea Crest Residence" class="w-24 h-24 rounded object-cover shrink-0 bg-light-surface-container">
+          <div class="flex-1 min-w-0 flex flex-col justify-between gap-1">
+            <div>
+              <h2 class="font-headline text-headline-sm text-light-on-surface truncate" data-design-text-token="headline-sm">Sea Crest Residence</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">Worli, Mumbai</p>
+            </div>
+            <p class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">₹ 18.5 Cr</p>
+            <p class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">4 Beds · 4 Baths · 4,520 sq ft</p>
+          </div>
+        </a>
+      </div>
+    </main>
+
+    <!-- Phase 3 Buyer Bottom Navigation: Home · Search · Saved · Account -->
+    <nav aria-label="Buyer navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-2 py-2 flex items-center justify-around z-20">
+      <a href="../buyer-home/BuyerHome.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../buyer-search-filters/BuyerSearchFilters.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">search</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Search</span>
+      </a>
+      <a href="../buyer-saved-homes/BuyerSavedHomes.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">favorite</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Saved</span>
+      </a>
+      <a href="../buyer-account/BuyerAccount.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Account</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

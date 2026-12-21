@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buyer Home — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Clean Phase 1 Header (No Alerts badge clutter) -->
+    <header class="px-page-margin pt-6 pb-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="font-display text-display-lg-mobile leading-none text-light-on-surface">M</span>
+        <div class="flex flex-col">
+          <span class="font-headline text-label-md tracking-widest uppercase text-light-on-surface">MONUMENT</span>
+          <span class="w-full border-b border-warm-taupe my-0.5"></span>
+          <span class="font-body text-label-sm tracking-widest uppercase text-light-on-surface-variant">ESTATES</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-6 px-page-margin">
+      <!-- Tappable Search Bar + Filter Trigger -->
+      <section aria-label="Search residences" class="flex flex-col gap-3">
+        <div class="flex items-center gap-2 rounded-full bg-light-surface-container-low border border-light-outline-variant pl-4 pr-1.5 py-1.5">
+          <a href="../buyer-search-filters/BuyerSearchFilters.html" class="flex-1 min-h-[44px] flex items-center gap-2.5 text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Search city, locality, or residence</span>
+          </a>
+          <a href="../buyer-search-filters/BuyerSearchFilters.html" aria-label="Open search and filters" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-primary text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">tune</span>
+          </a>
+        </div>
+
+        <!-- Quick City Jump Row -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-1" role="group" aria-label="Quick city jump">
+          <a href="../buyer-search-results/BuyerSearchResults.html" class="shrink-0 min-h-[44px] inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-4 py-2 font-body text-label-md hover:bg-light-surface-container">
+            <span data-design-text-token="label-md">Mumbai</span>
+          </a>
+          <a href="../buyer-search-results/BuyerSearchResults.html" class="shrink-0 min-h-[44px] inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-4 py-2 font-body text-label-md hover:bg-light-surface-container">
+            <span data-design-text-token="label-md">Delhi NCR</span>
+          </a>
+          <a href="../buyer-search-results/BuyerSearchResults.html" class="shrink-0 min-h-[44px] inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-4 py-2 font-body text-label-md hover:bg-light-surface-container">
+            <span data-design-text-token="label-md">Bengaluru</span>
+          </a>
+          <a href="../buyer-search-results/BuyerSearchResults.html" class="shrink-0 min-h-[44px] inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-4 py-2 font-body text-label-md hover:bg-light-surface-container">
+            <span data-design-text-token="label-md">Goa</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Editorial Headline -->
+      <section class="flex flex-col gap-1.5">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">Homes of rare <em class="italic">character</em></h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Exceptional residences across India&#39;s finest addresses.
+        </p>
+      </section>
+
+      <!-- Featured Hero Residence -->
+      <section aria-label="Featured residence">
+        <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="block rounded-lg overflow-hidden border border-light-outline-variant bg-light-inverse-surface">
+          <img src="images/image_1.png" alt="Sea Crest Residence terrace overlooking Worli, Mumbai" class="w-full h-72 object-cover">
+          <div class="bg-light-inverse-surface text-light-inverse-on-surface p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center rounded-full border border-warm-taupe px-3 py-1 font-body text-label-sm uppercase text-light-inverse-on-surface" data-design-text-token="label-sm">Featured</span>
+              <span class="font-body text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Worli, Mumbai</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-light-inverse-on-surface" data-design-text-token="headline-lg">Sea Crest Residence</h2>
+            <div class="border-t border-dark-outline-variant pt-3 flex items-center justify-between gap-3">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-headline text-headline-sm text-light-inverse-on-surface tabular-nums" data-design-text-token="headline-sm">₹ 18.5 Cr</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">4 Beds · 4 Baths · 4,520 sq ft</span>
+              </div>
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </span>
+            </div>
+          </div>
+        </a>
+      </section>
+
+      <!-- Featured Properties Section -->
+      <section aria-label="Featured properties" class="flex flex-col gap-4">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Featured Properties</h2>
+          <a href="../buyer-search-results/BuyerSearchResults.html" class="min-h-[44px] inline-flex items-center gap-1 font-body text-label-md uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface">
+            <span data-design-text-token="label-md">View all</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4">
+          <!-- Villa Veda (Price on request) -->
+          <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="rounded-md bg-light-surface-container-low border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="images/image_2.png" alt="Villa Veda in Assagao, Goa" class="w-full h-48 object-cover">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-baseline justify-between gap-2">
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Villa Veda</h3>
+                <span class="font-body text-label-md text-light-on-surface-variant uppercase shrink-0" data-design-text-token="label-md">Goa</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Assagao, North Goa</p>
+              <div class="border-t border-light-outline-variant pt-2.5 flex items-center justify-between gap-2">
+                <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Price on request</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">4 Beds · 5,800 sq ft</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Indiranagar Penthouse -->
+          <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="rounded-md bg-light-surface-container-low border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="images/image_3.png" alt="Indiranagar Penthouse in Bengaluru" class="w-full h-48 object-cover">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-baseline justify-between gap-2">
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Indiranagar Penthouse</h3>
+                <span class="font-body text-label-md text-light-on-surface-variant uppercase shrink-0" data-design-text-token="label-md">Bengaluru</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Indiranagar, Bengaluru</p>
+              <div class="border-t border-light-outline-variant pt-2.5 flex items-center justify-between gap-2">
+                <span class="font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">₹ 9.4 Cr</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">4 Beds · 4,900 sq ft</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- The Palm Villa -->
+          <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="rounded-md bg-light-surface-container-low border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="images/image_4.png" alt="The Palm Villa in Juhu, Mumbai" class="w-full h-48 object-cover">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-baseline justify-between gap-2">
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">The Palm Villa</h3>
+                <span class="font-body text-label-md text-light-on-surface-variant uppercase shrink-0" data-design-text-token="label-md">Mumbai</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Juhu, Mumbai</p>
+              <div class="border-t border-light-outline-variant pt-2.5 flex items-center justify-between gap-2">
+                <span class="font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">₹ 32 Cr</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">5 Beds · 7,300 sq ft</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Buyer Phase 1 Bottom Navigation: Home · Search · Inquiries · Account -->
+    <nav aria-label="Buyer navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-4 py-2 flex items-center justify-around z-20">
+      <a href="../buyer-home/BuyerHome.html" class="min-w-[64px] min-h-[48px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface">
+        <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-body text-label-md" data-design-text-token="label-md">Home</span>
+      </a>
+      <a href="../buyer-search-results/BuyerSearchResults.html" class="min-w-[64px] min-h-[48px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+        <span class="font-body text-label-md" data-design-text-token="label-md">Search</span>
+      </a>
+      <a href="../buyer-my-inquiries/BuyerMyInquiries.html" class="min-w-[64px] min-h-[48px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">inbox</span>
+        <span class="font-body text-label-md" data-design-text-token="label-md">Inquiries</span>
+      </a>
+      <a href="../buyer-account/BuyerAccount.html" class="min-w-[64px] min-h-[48px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+        <span class="font-body text-label-md" data-design-text-token="label-md">Account</span>
+      </a>
+    </nav>
+
+  </div>
+
+
+</body></html>

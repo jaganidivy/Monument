@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Alerts — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="px-page-margin pt-4 pb-3 flex flex-col gap-3">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <a href="../buyer-saved-homes/BuyerSavedHomes.html" class="min-h-[48px] min-w-[48px] inline-flex items-center justify-center rounded-full text-light-on-surface" aria-label="Back to Saved">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+          </a>
+          <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Saved alerts</h1>
+        </div>
+        <button type="button" id="toggle-alerts-empty" class="font-body text-label-sm text-light-on-surface-variant underline underline-offset-4">Toggle empty</button>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+        In-app alerts check for newly published matches when you open your notifications. No push notifications or SMS are sent.
+      </p>
+      <a href="../buyer-search-filters/BuyerSearchFilters.html" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 font-body text-label-lg">
+        Create alert from Search
+      </a>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-2 flex flex-col gap-4">
+      <section id="alerts-list" class="flex flex-col gap-3.5">
+        <!-- Alert Card 1 -->
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <h2 class="font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">Mumbai · ₹ 10 Cr+ · 4+ beds</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Villa, Penthouse · Any baths</p>
+            </div>
+            <input type="checkbox" checked aria-label="Enable alert for Mumbai" class="h-5 w-5 rounded border-light-outline text-light-primary focus:ring-0 mt-1">
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">2 new matches</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Checked 21 Dec 2026</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-2.5 flex items-center justify-between">
+            <a href="../buyer-search-results/BuyerSearchResults.html" class="min-h-[40px] inline-flex items-center font-body text-label-md text-light-on-surface underline underline-offset-4">View matches</a>
+            <button type="button" class="min-h-[40px] font-body text-label-md text-light-on-surface-variant">Delete</button>
+          </div>
+        </article>
+
+        <!-- Alert Card 2 -->
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Assagao, Goa · Villa</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Any price · 3+ beds</p>
+            </div>
+            <input type="checkbox" checked aria-label="Enable alert for Goa" class="h-5 w-5 rounded border-light-outline text-light-primary focus:ring-0 mt-1">
+          </div>
+          <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Checked 20 Dec 2026</span>
+          <div class="border-t border-light-outline-variant pt-2.5 flex items-center justify-between">
+            <a href="../buyer-search-results/BuyerSearchResults.html" class="min-h-[40px] inline-flex items-center font-body text-label-md text-light-on-surface underline underline-offset-4">View matches</a>
+            <button type="button" class="min-h-[40px] font-body text-label-md text-light-on-surface-variant">Delete</button>
+          </div>
+        </article>
+
+        <!-- Inline Note from Search Results -->
+        <aside class="rounded-md bg-light-surface-container border border-light-outline-variant p-3.5">
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Tip: Tap &#34;Save this search for in-app alerts&#34; on any Search Results screen to track new homes here.
+          </p>
+        </aside>
+      </section>
+
+      <!-- Empty State -->
+      <section id="alerts-empty" hidden class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-3">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">No saved searches yet</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Save a filter set from Search to track new homes.
+        </p>
+      </section>
+    </main>
+
+    <!-- Phase 3 Buyer Bottom Navigation: Home · Search · Saved · Account -->
+    <nav aria-label="Buyer navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-low border-t border-light-outline-variant px-2 py-2 flex items-center justify-around z-20">
+      <a href="../buyer-home/BuyerHome.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../buyer-search-filters/BuyerSearchFilters.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">search</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Search</span>
+      </a>
+      <a href="../buyer-saved-homes/BuyerSavedHomes.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Saved</span>
+      </a>
+      <a href="../buyer-account/BuyerAccount.html" class="min-h-[48px] min-w-[64px] flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Account</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('toggle-alerts-empty');
+      var list = document.getElementById('alerts-list');
+      var empty = document.getElementById('alerts-empty');
+      btn.addEventListener('click', function () {
+        var isHidden = list.hasAttribute('hidden');
+        if (isHidden) {
+          list.removeAttribute('hidden');
+          empty.setAttribute('hidden', '');
+        } else {
+          list.setAttribute('hidden', '');
+          empty.removeAttribute('hidden');
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

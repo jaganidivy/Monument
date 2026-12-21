@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lead Detail — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-10" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="px-page-margin pt-4 pb-3 border-b border-light-outline-variant flex items-center gap-2">
+      <a href="../agent-leads/AgentLeadInbox.html" class="min-h-[48px] min-w-[48px] inline-flex items-center justify-center rounded-full text-light-on-surface" aria-label="Back to Leads">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Lead detail</h1>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-4 flex flex-col gap-5">
+      <!-- State Switcher for Reviewing Lead Variants -->
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+        <button type="button" data-ld="inquiry" class="ld-tab min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-body text-label-md">Inquiry</button>
+        <button type="button" data-ld="vendor" class="ld-tab min-h-[36px] rounded-full text-light-on-surface-variant font-body text-label-md">Vendor lead</button>
+        <button type="button" data-ld="suppressed" class="ld-tab min-h-[36px] rounded-full text-light-on-surface-variant font-body text-label-md">Suppressed</button>
+      </div>
+
+      <!-- VARIANT 1: BILLABLE BUYER INQUIRY -->
+      <section id="ld-inquiry" class="ld-panel flex flex-col gap-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Inquiry</span>
+          <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Billable</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums ml-auto" data-design-text-token="label-sm">21 Dec, 10:42 AM</span>
+        </div>
+
+        <!-- Linked Listing -->
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3.5 flex items-center gap-3">
+          <img src="images/image_1.png" alt="Sea Crest Residence" class="w-16 h-16 rounded object-cover shrink-0 bg-light-surface-container">
+          <div class="min-w-0 flex flex-col gap-0.5">
+            <h2 class="font-headline text-headline-sm text-light-on-surface truncate" data-design-text-token="headline-sm">Sea Crest Residence</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">Worli, Mumbai · ₹ 18.5 Cr</p>
+          </div>
+        </article>
+
+        <!-- Sender Details (Display only — NO Call/WhatsApp/SMS/Chat buttons) -->
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">Buyer</span>
+            <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Rohan Kapoor</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-3 grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Preferred contact</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Email</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Verification</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Verified buyer</span>
+            </div>
+          </div>
+          <div class="border-t border-light-outline-variant pt-3 flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Message</span>
+            <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+              Interested in a private viewing next Thursday afternoon. Looking for a sea-facing residence with private lift access and covered parking for three cars.
+            </p>
+          </div>
+        </article>
+
+        <!-- Billing Record -->
+        <aside class="rounded-md bg-light-surface-container border border-light-outline-variant p-4 flex flex-col gap-1">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Billing status: Billable</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Verified buyer account; first inquiry on this listing within 30 days.
+          </p>
+        </aside>
+      </section>
+
+      <!-- VARIANT 2: VENDOR LEAD -->
+      <section id="ld-vendor" hidden class="ld-panel flex flex-col gap-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Vendor Lead</span>
+          <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Unpaid</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums ml-auto" data-design-text-token="label-sm">20 Dec, 4:15 PM</span>
+        </div>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">Private owner</span>
+            <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Vikramaditya Rao</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-3 grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Locality</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Malabar Hill, Mumbai</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Expected asking</span>
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">₹ 26 Cr</span>
+            </div>
+          </div>
+          <div class="border-t border-light-outline-variant pt-3 flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Owner note</span>
+            <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+              Seeking discreet representation for a 5,200 sq ft heritage apartment. Prefer off-market introductions to verified buyers only.
+            </p>
+          </div>
+        </article>
+
+        <aside class="rounded-md bg-light-surface-container border border-light-outline-variant p-4 flex flex-col gap-1">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Billing status: Unpaid</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Vendor lead assigned to your agency. Billing settlement is handled in the Phase 2 ledger.
+          </p>
+        </aside>
+      </section>
+
+      <!-- VARIANT 3: SUPPRESSED (DUPLICATE / UNVERIFIED) -->
+      <section id="ld-suppressed" hidden class="ld-panel flex flex-col gap-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Inquiry</span>
+          <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Duplicate</span>
+          <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Not billable</span>
+        </div>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">Buyer</span>
+            <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Siddharth Menon</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-3 flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Message</span>
+            <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+              Following up on my earlier request regarding parking allocation and society maintenance charges.
+            </p>
+          </div>
+        </article>
+
+        <aside class="rounded-md bg-light-surface-container border border-light-outline-variant p-4 flex flex-col gap-1">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Billing status: Not billable</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Suppressed from billing because this buyer submitted an inquiry for the same listing within the past 30 days.
+          </p>
+        </aside>
+      </section>
+
+      <!-- Internal Agency Controls (No external chat/call/SMS) -->
+      <section class="flex flex-col gap-3 pt-2 border-t border-light-outline-variant">
+        <div class="flex flex-col gap-1.5">
+          <label for="agent-note" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Private agency note</label>
+          <textarea id="agent-note" rows="2" placeholder="Internal follow-up note (not shared with buyer)" class="w-full rounded bg-light-surface-container-low border border-light-outline-variant p-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0"></textarea>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <button type="button" class="min-h-[48px] rounded-full bg-light-primary text-light-on-primary px-4 font-body text-label-md">Mark contacted</button>
+          <button type="button" class="min-h-[48px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface px-4 font-body text-label-md">Archive lead</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.ld-tab');
+      var panels = document.querySelectorAll('.ld-panel');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var id = tab.getAttribute('data-ld');
+          tabs.forEach(function (t) {
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('text-light-on-surface-variant');
+          });
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          tab.classList.remove('text-light-on-surface-variant');
+          panels.forEach(function (p) { p.setAttribute('hidden', ''); });
+          var target = document.getElementById('ld-' + id);
+          if (target) target.removeAttribute('hidden');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between px-page-margin pt-10 pb-8" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Brand Lockup & Intro -->
+    <header class="flex flex-col gap-5">
+      <div class="flex items-center gap-3">
+        <span class="font-display text-display-lg-mobile leading-none text-light-on-surface">M</span>
+        <div class="flex flex-col">
+          <span class="font-headline text-label-md tracking-widest uppercase text-light-on-surface">MONUMENT</span>
+          <span class="w-full border-b border-warm-taupe my-0.5"></span>
+          <span class="font-body text-label-sm tracking-widest uppercase text-light-on-surface-variant">ESTATES</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">A private collection of Indian <em class="italic">residences</em></h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Curated homes from ₹ 5 Cr across Mumbai, Delhi NCR, Bengaluru, and Goa.
+        </p>
+      </div>
+    </header>
+
+    <!-- Sign In Form -->
+    <main class="flex-1 flex flex-col justify-center py-6 gap-5">
+      <form id="signInForm" class="flex flex-col gap-4" novalidate>
+        <!-- Email -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-1.5">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Email address</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-body-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">mail</span>
+            <input id="emailInput" type="email" value="arjun.singhania@domain.in" placeholder="you@domain.in" inputmode="email" class="w-full min-h-[48px] rounded bg-light-surface-container-low border border-light-outline-variant pl-10 pr-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+        </label>
+
+        <!-- Password with show/hide toggle -->
+        <div class="w-full flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <label for="passwordInput" class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Password</label>
+            <a href="#forgot" class="font-body text-label-md text-light-on-surface-variant underline underline-offset-4 min-h-[24px] inline-flex items-center" data-design-text-token="label-md">Forgot password?</a>
+          </div>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-body-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">lock</span>
+            <input id="passwordInput" type="password" value="monument2026" placeholder="Enter your password" class="w-full min-h-[48px] rounded bg-light-surface-container-low border border-light-outline-variant pl-10 pr-12 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <button id="togglePassword" type="button" aria-label="Show password" class="absolute right-1 inline-flex items-center justify-center w-11 h-11 rounded-full text-light-on-surface-variant hover:text-light-on-surface">
+              <span id="eyeIcon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Inline Validation / Error Placeholder -->
+        <div id="errorNote" class="rounded bg-light-error-container border border-light-outline-variant px-3.5 py-2.5 flex items-center gap-2">
+          <span class="material-symbols-outlined text-body-md text-light-on-error-container shrink-0" aria-hidden="true">error</span>
+          <p class="font-body text-body-sm text-light-on-error-container" data-design-text-token="body-sm">
+            Validation example: Check that your email and password match.
+          </p>
+        </div>
+
+        <a href="../buyer-home/BuyerHome.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">Sign in</span>
+        </a>
+      </form>
+
+      <!-- Guest & Create Account Links -->
+      <div class="flex flex-col gap-3 pt-2">
+        <a href="../buyer-home/BuyerHome.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full min-h-[48px] inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-6 py-3.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg">Browse listings</span>
+        </a>
+
+        <div class="flex items-center justify-center gap-1.5 pt-1">
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">New to Monument?</span>
+          <a href="../sign-up/SignUp.html" class="font-body text-label-lg text-light-on-surface underline underline-offset-4 py-2 px-1" data-design-text-token="label-lg">Create an account</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer Demo Note -->
+    <footer class="pt-4 border-t border-light-outline-variant text-center">
+      <p class="font-body text-label-md text-light-on-surface-variant text-balance" data-design-text-token="label-md">
+        Sample listings &amp; fictional agencies for demonstration only.
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('togglePassword');
+      var pwd = document.getElementById('passwordInput');
+      var eye = document.getElementById('eyeIcon');
+      toggle.addEventListener('click', function () {
+        var isHidden = pwd.getAttribute('type') === 'password';
+        pwd.setAttribute('type', isHidden ? 'text' : 'password');
+        eye.textContent = isHidden ? 'visibility_off' : 'visibility';
+        toggle.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Valuation Estimate — Monument Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-taupe': '#A79B8D',
+        'deep-charcoal': '#1C1C1C',
+        'soft-ivory': '#FBF8F2',
+        'warm-ivory': '#F3EEE6',
+        'light-primary': '#232323',
+        'light-on-primary': '#FBF8F2',
+        'light-primary-container': '#1C1C1C',
+        'light-on-primary-container': '#F3EEE6',
+        'light-secondary': '#5E574E',
+        'light-on-secondary': '#FBF8F2',
+        'light-secondary-container': '#EAE3D7',
+        'light-on-secondary-container': '#232323',
+        'light-background': '#F3EEE6',
+        'light-on-background': '#232323',
+        'light-surface': '#F3EEE6',
+        'light-surface-container-lowest': '#FBF8F2',
+        'light-surface-container-low': '#FBF8F2',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E7DFD1',
+        'light-on-surface': '#232323',
+        'light-on-surface-variant': '#5E574E',
+        'light-outline': '#7A7167',
+        'light-outline-variant': '#DDD4C6',
+        'light-inverse-surface': '#1C1C1C',
+        'light-inverse-on-surface': '#FBF8F2',
+        'light-error': '#7A3E36',
+        'light-on-error': '#FBF8F2',
+        'light-error-container': '#EFE0DC',
+        'light-on-error-container': '#4E231D',
+        'dark-primary': '#FBF8F2',
+        'dark-on-primary': '#1C1C1C',
+        'dark-background': '#1C1C1C',
+        'dark-on-background': '#F3EEE6',
+        'dark-surface': '#1C1C1C',
+        'dark-surface-container-low': '#232323',
+        'dark-surface-container': '#2B2A28',
+        'dark-on-surface': '#F3EEE6',
+        'dark-on-surface-variant': '#B8AEA2',
+        'dark-outline': '#A79B8D',
+        'dark-outline-variant': '#3A3835',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-10" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="px-page-margin pt-4 pb-3 border-b border-light-outline-variant flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <a href="../buyer-property-detail/BuyerPropertyDetail.html" class="min-h-[48px] min-w-[48px] inline-flex items-center justify-center rounded-full text-light-on-surface" aria-label="Back to Property Detail">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Indicative estimate</h1>
+      </div>
+      <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">Demo estimate</span>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-4 flex flex-col gap-5">
+      <!-- Variant Switcher -->
+      <div class="grid grid-cols-3 gap-1.5 p-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+        <button type="button" data-val="standard" class="val-tab min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">Standard</button>
+        <button type="button" data-val="hidden" class="val-tab min-h-[36px] rounded-full text-light-on-surface-variant font-body text-label-sm">Hidden price</button>
+        <button type="button" data-val="insufficient" class="val-tab min-h-[36px] rounded-full text-light-on-surface-variant font-body text-label-sm">Low data</button>
+      </div>
+
+      <!-- STANDARD STATE -->
+      <section id="val-standard" class="val-panel flex flex-col gap-4">
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">Sea Crest Residence</span>
+            <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">Demo estimate</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-display text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">≈ ₹ 17.4 Cr</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Calculated purely as average ₹ / sq ft × area</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-3 flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Mumbai · Penthouse average</span>
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">₹ 38,500 / sq ft</span>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sample size</span>
+              <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">From 8 sample listings</span>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Area used</span>
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">4,520 sq ft</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- HIDDEN-PRICE LISTING STATE (Benchmark ONLY — NEVER leaks asking price) -->
+      <section id="val-hidden" hidden class="val-panel flex flex-col gap-4">
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">Villa Veda · Price on request</span>
+            <span class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-0.5 font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">Demo estimate</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-display text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">₹ 24,200 / sq ft</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Goa · Villa sample benchmark only</span>
+          </div>
+          <p class="border-t border-light-outline-variant pt-3 font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Asking-price comparison is hidden because this residence is listed as &#34;Price on request&#34;.
+          </p>
+        </article>
+      </section>
+
+      <!-- INSUFFICIENT DATA STATE -->
+      <section id="val-insufficient" hidden class="val-panel flex flex-col gap-4">
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-2">
+          <span class="font-body text-label-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-sm">Demo estimate</span>
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            Not enough sample listings for this city and property type to calculate a demo estimate.
+          </p>
+        </article>
+      </section>
+
+      <!-- Mandatory Disclaimer Block -->
+      <aside class="rounded-md bg-light-surface-container border border-light-outline-variant p-4">
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Demo estimate only. Calculated from sample listings&#39; average price per sq ft by city and property type. Not an official appraisal, legal advice, or market valuation.
+        </p>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.val-tab');
+      var panels = document.querySelectorAll('.val-panel');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var mode = tab.getAttribute('data-val');
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.classList.toggle('bg-light-primary', on);
+            t.classList.toggle('text-light-on-primary', on);
+            t.classList.toggle('text-light-on-surface-variant', !on);
+          });
+          panels.forEach(function (p) { p.setAttribute('hidden', ''); });
+          var target = document.getElementById('val-' + mode);
+          if (target) target.removeAttribute('hidden');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
